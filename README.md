@@ -167,6 +167,7 @@ According to research, Vibe Coding includes 5 main development patterns:
 * [v0.dev](https://v0.dev/) - AI UI component generator for React/Next.js
 * [Replit](https://replit.com/) - AI-powered online IDE
 * [Codeium](https://codeium.com/) - AI coding assistant in browser
+* [Seele AI](https://www.seeles.ai/) - Generate game logic from prompts and playtest it in the browser
 
 ### Agent Frameworks
 
